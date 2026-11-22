@@ -170,9 +170,9 @@ enum EightBallSituations {
         story: String(localized: "You've cleared your stripes. The 8 sits off the left rail near the corner, and a solid blocks it."),
         escapes: [
             Words(id: "A", title: String(localized: "One-rail kick"),
-                  aim: String(localized: "Kick off the left rail just short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner."),
+                  aim: String(localized: "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner."),
                   cue: String(localized: "Level, a little follow, no side."),
-                  speed: String(localized: "Gentle: a soft roll, even on slow felt."),
+                  speed: String(localized: "Medium."),
                   commonMiss: String(localized: "Too much speed: the 8 is hit too hard off the rail and jumps out of the corner.")),
             Words(id: "B", title: String(localized: "Three-rail kick"),
                   aim: String(localized: "Left rail at the second diamond, the head rail just right of the middle, the right rail at the first diamond, then the length of the table onto the 8."),
@@ -189,7 +189,7 @@ enum EightBallSituations {
         story: String(localized: "Hill-hill, you're on stripes and hooked mid-table. Your 13 sits just off the foot rail."),
         escapes: [
             Words(id: "A", title: String(localized: "Two-rail Z kick"),
-                  aim: String(localized: "Right rail at the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner."),
+                  aim: String(localized: "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner."),
                   cue: String(localized: "On the bridge: head flat a hand's width back, cue in the notch, light fingers on the butt. Level, a little draw and a touch of left side."),
                   speed: String(localized: "Firm: it has to carry two rails and still push the 13 in."),
                   commonMiss: String(localized: "Too much side: the cue ball comes off the foot rail before it reaches the 13.")),

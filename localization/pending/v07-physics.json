@@ -6,7 +6,9 @@
   "Foot rail just right of the first diamond, the left rail near the corner, the right rail past the side pocket, then up the table to the 9.",
   "Kick off the foot rail just under half a diamond right of the middle. The cue ball comes back up and cuts the 13 into the right side pocket.",
   "Bank cross-side",
-  "Cut the 13 into the right rail just past the side pocket, so it banks straight back across the table into the left side pocket."
+  "Cut the 13 into the right rail just past the side pocket, so it banks straight back across the table into the left side pocket.",
+  "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+  "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner."
  ],
  "translations": [
   {
@@ -393,6 +395,116 @@
    "culture": "ar",
    "key": "Cut the 13 into the right rail just past the side pocket, so it banks straight back across the table into the left side pocket.",
    "text": "اقطع الكرة 13 نحو الحافة اليمنى بعد الجيب الجانبي مباشرة، فترتد عبر الطاولة إلى الجيب الجانبي الأيسر."
+  },
+  {
+   "culture": "es",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Rebota en la banda izquierda un tercio de diamante antes del sexto diamante, tocando la 8 fina para que corra por la banda a la esquina izquierda del pie."
+  },
+  {
+   "culture": "fr",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Bricole sur la bande gauche à un tiers de mouche avant la sixième mouche, en prenant la 8 finement pour qu'elle longe la bande jusqu'au coin gauche du pied."
+  },
+  {
+   "culture": "de",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Vorbänder an der linken Bande etwa einen Drittel Diamanten vor dem sechsten Diamanten, die 8 dünn treffen, damit sie an der Bande entlang in die linke Fußecke läuft."
+  },
+  {
+   "culture": "it",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Rimbalza sulla sponda sinistra circa un terzo di diamante prima del sesto diamante, prendendo la 8 fine perché corra lungo la sponda nell'angolo sinistro di fondo."
+  },
+  {
+   "culture": "pt",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Tabela na tabela esquerda cerca de um terço de diamante antes do sexto diamante, apanhando a 8 fina para que corra rente à tabela até ao canto esquerdo do pé."
+  },
+  {
+   "culture": "pt-BR",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Tabela na tabela esquerda cerca de um terço de diamante antes do sexto diamante, pegando a 8 fina para ela correr rente à tabela até o canto esquerdo do pé."
+  },
+  {
+   "culture": "ja",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "左クッションの6つ目のポイントの3分の1ポイントほど手前でキックし、8番を薄く当ててクッション沿いにフット左コーナーへ。"
+  },
+  {
+   "culture": "ko",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "왼쪽 쿠션의 여섯 번째 포인트보다 3분의 1 포인트쯤 못 미쳐 킥하고, 8번을 얇게 맞혀 쿠션을 따라 풋 왼쪽 코너로 보내세요."
+  },
+  {
+   "culture": "zh-Hans",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "打左库第六个星点前约三分之一个星点处，薄薄带到 8 号球，让它沿库边滚进脚端左角袋。"
+  },
+  {
+   "culture": "ru",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "Через левый борт примерно за треть метки до шестой метки, тонко задень 8, чтобы она пошла вдоль борта в левый нижний угол."
+  },
+  {
+   "culture": "ar",
+   "key": "Kick off the left rail about a third of a diamond short of the sixth diamond, catching the 8 thin so it runs down the rail into the foot-left corner.",
+   "text": "ارتدّ عن الحافة اليسرى قبل الماسة السادسة بنحو ثلث ماسة، وأصب الكرة 8 برقة لتجري على الحافة إلى زاوية القدم اليسرى."
+  },
+  {
+   "culture": "es",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Banda derecha justo antes del primer diamante pasada la lateral, luego la banda del pie, y por ella hasta la 13 y dentro de la esquina izquierda del pie."
+  },
+  {
+   "culture": "fr",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Bande droite juste avant la première mouche après la poche du milieu, puis la bande du pied, et le long de celle-ci dans la 13 puis dans le coin gauche du pied."
+  },
+  {
+   "culture": "de",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Rechte Bande knapp vor dem ersten Diamanten hinter der Mitteltasche, dann die Fußbande und an ihr entlang in die 13 und weiter in die linke Fußecke."
+  },
+  {
+   "culture": "it",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Sponda destra appena prima del primo diamante dopo la buca centrale, poi la sponda di fondo, e lungo questa sulla 13 e dentro l'angolo sinistro di fondo."
+  },
+  {
+   "culture": "pt",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Tabela direita logo antes do primeiro diamante depois da lateral, depois a tabela do pé, e ao longo dela até à 13 e para o canto esquerdo do pé."
+  },
+  {
+   "culture": "pt-BR",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Tabela direita logo antes do primeiro diamante depois da lateral, depois a tabela do pé, e rente a ela até a 13 e para o canto esquerdo do pé."
+  },
+  {
+   "culture": "ja",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "右クッションのサイドポケットの先の1つ目のポイントの少し手前、次にフットクッション、それに沿って13番へ、そしてフット左コーナーへ。"
+  },
+  {
+   "culture": "ko",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "오른쪽 쿠션 사이드 포켓 다음 첫 번째 포인트 바로 앞, 그다음 풋 쿠션, 그걸 따라 13번으로, 그리고 풋 왼쪽 코너로."
+  },
+  {
+   "culture": "zh-Hans",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "右库中袋后第一个星点稍前处，然后脚库，沿脚库打到 13 号球，再送进脚端左角袋。"
+  },
+  {
+   "culture": "ru",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "Правый борт чуть не доходя первой метки за средней лузой, затем нижний борт и вдоль него в 13 и дальше в левый нижний угол."
+  },
+  {
+   "culture": "ar",
+   "key": "Right rail just short of the first diamond past the side pocket, then the foot rail, and along it into the 13 and on into the foot-left corner.",
+   "text": "الحافة اليمنى قبل الماسة الأولى بعد الجيب الجانبي بقليل، ثم حافة القدم، وعلى طولها إلى الكرة 13 ثم إلى زاوية القدم اليسرى."
   }
  ]
 }

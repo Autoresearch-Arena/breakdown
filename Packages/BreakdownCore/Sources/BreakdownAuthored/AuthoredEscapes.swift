@@ -121,35 +121,39 @@ public enum AuthoredEscapes {
     // MARK: 5. Kick for the Game (Dive-bar felt)
     // On the 0.7.0 physics (21-Nov-2026: the coupled rail, the push rule and the re-tuned cloths), checked with
     // "BreakProbe eightball near", "relay" and "wide" and walked again with "eightball verify"; aim windows in degrees.
-    // A: re-searched near its old stroke on the re-tuned felt; left rail at along 6.00; aim 26.61 to 26.93, power 1.45 to
-    //   2.10 m/s, tip -3.0 to +14.0 mm. B: re-searched; left rail at along 2.14, head rail at across 2.45, right rail at
-    //   along 0.87; aim 119.16 to 120.10, power 6.95 to 7.50 m/s, tip +9.5 to +13.5 mm.
+    // The 8 moved off the left rail from across 0.2 to 0.35, still by the foot-left corner and blocked ("eightball relay
+    //   ... two": the nearest place where both kicks hold two aim steps; the hook checked again, no direct makes). On
+    //   the re-tuned dive-bar felt. A: left rail at along 5.64; aim 29.14 to 30.50, power 1.40 to 2.85 m/s, tip -6.5 to
+    //   +14.0 mm. B: left rail at along 2.04, head rail at across 2.18, right rail at along 1.04; aim 121.71 to 122.97,
+    //   power 6.55 to 7.45 m/s, tip +9.0 to +14.0 mm.
     public static let kickForTheGame = AuthoredSituation(
-        id: "kick-for-the-game", number: 5, cue: Diamond(1.6, 3.0), eight: Diamond(0.2, 6.8),
+        id: "kick-for-the-game", number: 5, cue: Diamond(1.6, 3.0), eight: Diamond(0.35, 6.8),
         balls: [1: Diamond(1.0, 4.6), 4: Diamond(2.8, 6.4), 6: Diamond(3.5, 2.0), 7: Diamond(2.2, 7.6)],
         group: .stripes, surface: .diveBar,
         escapes: [
-            kick("A", rails: 1, AuthoredStrike(aim: 26.77, power: 1.75, tipUp: 0.0055, tipSide: 0),
+            kick("A", rails: 1, AuthoredStrike(aim: 29.82, power: 2.10, tipUp: 0.0040, tipSide: 0),
                  .ball(8, pocket: .footLeft), rating: 3),
-            kick("B", rails: 3, AuthoredStrike(aim: 119.72, power: 7.15, tipUp: 0.0115, tipSide: 0),
+            kick("B", rails: 3, AuthoredStrike(aim: 122.45, power: 7.05, tipUp: 0.0115, tipSide: 0),
                  .ball(8, pocket: .footLeft), rating: 5),
         ])
 
     // MARK: 6. The Z Shot (bridge)
     // On the 0.7.0 physics (21-Nov-2026: the coupled rail, the push rule and the re-tuned cloths), checked with
     // "BreakProbe eightball near", "relay" and "wide" and walked again with "eightball verify"; aim windows in degrees.
-    // A: re-searched near its old stroke; right rail at along 4.92, foot rail at across 1.75; aim -36.91 to -36.59, power
-    //   4.00 to 5.05 m/s, tip -5.5 to -0.5 mm, side -3.0 mm. B: re-searched; left rail at along 5.13, right rail at along
-    //   7.35, foot rail at across 2.06; aim 52.30 to 52.82, power 4.90 to 5.90 m/s, tip -10.0 mm.
+    // The 13 moved along the foot rail from across 1.5 to 1.2, still just off it ("eightball relay ... two": the nearest
+    //   place where both kicks hold two aim steps; the hook checked again, no direct makes). A: right rail at along 4.82,
+    //   foot rail at across 1.46; aim -38.71 to -38.15, power 2.90 to 3.90 m/s, tip -6.5 to -5.5 mm, side -3.0 mm. B: left
+    //   rail at along 5.10, right rail at along 7.29, foot rail at across 1.80; aim 52.65 to 53.29, power 4.85 to
+    //   6.10 m/s, tip -10.0 mm.
     public static let zShot = AuthoredSituation(
         id: "the-z-shot", number: 6, cue: Diamond(2.6, 3.2), eight: Diamond(1.2, 3.0),
-        balls: [13: Diamond(1.5, 7.85), 15: Diamond(3.0, 1.2), 2: Diamond(0.6, 6.4), 4: Diamond(2.27, 4.6),
+        balls: [13: Diamond(1.2, 7.85), 15: Diamond(3.0, 1.2), 2: Diamond(0.6, 6.4), 4: Diamond(2.27, 4.6),
                 6: Diamond(1.9, 5.8), 7: Diamond(2.8, 2.3)],
         group: .stripes, surface: .cloth,
         escapes: [
-            kick("A", rails: 2, AuthoredStrike(aim: -36.77, power: 4.55, tipUp: -0.0030, tipSide: -0.0030),
+            kick("A", rails: 2, AuthoredStrike(aim: -38.43, power: 3.40, tipUp: -0.0060, tipSide: -0.0030),
                  .ball(13, pocket: .footLeft), rating: 4, bridge: true),
-            kick("B", rails: 3, AuthoredStrike(aim: 52.54, power: 5.40, tipUp: -0.0100, tipSide: 0),
+            kick("B", rails: 3, AuthoredStrike(aim: 52.97, power: 5.45, tipUp: -0.0100, tipSide: 0),
                  .ball(13, pocket: .footLeft), rating: 5, bridge: true),
         ])
 
