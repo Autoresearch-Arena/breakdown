@@ -13,7 +13,7 @@ first among them; the plans 0.6.6 finished moved from Planned to Built).
 Edited: Claude Opus 5.5 High, 22-November-2026 (status note for 0.7.5, plans/22-Nov-2026-v075-whatif-and-gaps-plan.md
 stream whatif item 10: the what-if fork is built, and the contact normals and tangents with the momentum triangle, built
 in 0.7.4, leave the missing list).
-Edited: Claude Opus 5.5 Medium, 2-December-2026 (section 8.6: new large data goes on the farm NAS).
+Edited: Claude Opus 5.5 Medium, 2-December-2026 (section 8.6 and section 12: new large data goes on the farm NAS).
 
 ## Status note, 21 November 2026 (corrected for 0.7.0, updated for 0.7.5): what is built, what is missing, what is dropped
 
@@ -538,7 +538,7 @@ Only the engine-agnostic event model and recorder (outcomes plus optional input)
 4. Object capture for single-object quality, reconstructing on the Mac.
 5. Non-depth fallback with a bundled depth model, only if the audience justifies it.
 
-A scan file format and fixture player let the whole pipeline run from saved scans on the Mac and in the simulator; only the capture screens are device-only. Scan data lives on the Team 4TB drive per section 8.6.
+A scan file format and fixture player let the whole pipeline run from saved scans on the Mac and in the simulator; only the capture screens are device-only. New scan data goes on the farm NAS per section 8.6.
 
 ## 13. References
 
