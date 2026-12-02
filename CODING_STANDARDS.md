@@ -3,6 +3,7 @@ Author: GPT-6.1 Sol (inherited reasoning)
 Date: 10-November-2026
 PURPOSE: Define the shared coding and documentation standards for Breakdown, with a local section for its Swift app, physics package, tests, assets and build output.
 SRP/DRY check: Pass - one standards file per repo, same core text in all four contest repos; the last section differs.
+Edited: Claude Opus 5.5 Medium, 2-December-2026 (new large data goes on the farm NAS).
 -->
 # Coding standards
 
@@ -141,4 +142,5 @@ translated, from the first draft, not added later.
 - Keep the physics independent of Apple user-interface frameworks; run existing package tests when changing it.
 - Check both Mac and iPhone simulator builds when changing platform-facing code. Rendering changes also need visual inspection.
 - Geometry, textures and audio are currently generated in code. Record source and redistribution terms before importing assets or dependencies.
-- Keep signing material, environment files and build products out of Git. New large output belongs on the Team 4TB drive.
+- Keep signing material, environment files and build products out of Git. Build scratch stays on the Team 4TB drive; new large data
+  (scans, models, recordings) goes on the farm NAS (NAS12TB, see README), and what is already on Team 4TB stays put.

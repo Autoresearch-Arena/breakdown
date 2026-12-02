@@ -13,6 +13,7 @@ first among them; the plans 0.6.6 finished moved from Planned to Built).
 Edited: Claude Opus 5.5 High, 22-November-2026 (status note for 0.7.5, plans/22-Nov-2026-v075-whatif-and-gaps-plan.md
 stream whatif item 10: the what-if fork is built, and the contact normals and tangents with the momentum triangle, built
 in 0.7.4, leave the missing list).
+Edited: Claude Opus 5.5 Medium, 2-December-2026 (section 8.6: new large data goes on the farm NAS).
 
 ## Status note, 21 November 2026 (corrected for 0.7.0, updated for 0.7.5): what is built, what is missing, what is dropped
 
@@ -423,7 +424,7 @@ A hand-written project with a plane, a sphere, a directional light and a perspec
 
 ### 8.6 Data and storage rule
 
-All large data (scan captures, depth captures, reconstructed models, model weights, recordings beyond tiny fixtures) lives on the Team 4TB drive under data/breakdown, with models in a models subfolder. Nothing large goes in the repo or on the internal drive. If the drive is not mounted, stop and say so. Only tiny synthetic fixtures for unit tests live in the repo. Any helper agent doing data work must be told this in its task text.
+New large data (scan captures, depth captures, reconstructed models, model weights, recordings beyond tiny fixtures) goes on the farm NAS (NAS12TB, see README) under datasets/breakdown, with models under models; what is already on the Team 4TB drive under data/breakdown stays there. Nothing large goes in the repo or on the internal drive. If the NAS is not mounted, stop and say so. Only tiny synthetic fixtures for unit tests live in the repo. Any helper agent doing data work must be told this in its task text.
 
 ## 9. Testing plan
 
