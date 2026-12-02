@@ -14,6 +14,7 @@ Edited: Claude Opus 5.5 High, 21-November-2026 (0.7.2: the real games are played
 Edited: Claude Opus 5.5 Medium, 26-November-2026 (0.7.10 words, plans/25-Nov-2026-fewer-words-and-honest-claims-plan.md
         Part C: only claims a reader can check on the device. "Real games" are full games; Behind the 8-Ball's card is
         described by what it gives (the aim, speed and spin the escape used), not as advice for a real table.)
+Edited: Claude Opus 5.5 Medium, 2-December-2026 (farm NAS pointer in Build and run).
 PURPOSE: Explain the working game, how it is built and checked, how to build it, and where the project documents are.
 SRP/DRY check: Pass - checked the app's code, the CHANGELOG, the spec and the plans; detail stays in those documents
         and is linked, not repeated.
@@ -106,7 +107,10 @@ tries the guessed physics numbers against the real-table checks (`BreakProbe swe
 Use a Mac with full Xcode selected as the active developer tools, not only the command-line tools. The package needs
 Swift tools 6.2; the app targets iOS 26 and macOS 26. Windows and Linux cannot build the Apple user interface.
 
-On the shared Mac Mini, all build output goes on the Team 4TB drive, never the internal drive. Run the physics tests:
+On the shared Mac Mini, all build output goes on the Team 4TB drive, never the internal drive. To share files with the
+rest of Autoresearch-Arena, use the farm's 12 TB storage box (NAS12TB, 192.168.0.66, farm network only; mounted at
+`/mnt/farm` on Jethro and Cletus and `~/farm-nas` on the Mac Mini): one disk with no backup, so never the only copy and
+no secrets. Playbook: https://github.com/Autoresearch-Arena/internal/blob/main/docs/farm-nas.md. Run the physics tests:
 
 ```sh
 swift test --package-path Packages/BreakdownCore --scratch-path "/Volumes/Team 4TB/breakdown-build/spm"
