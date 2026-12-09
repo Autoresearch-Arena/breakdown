@@ -8,6 +8,19 @@ SRP/DRY check: Pass — checked existing README, specification and history; link
 
 All notable changes to this project are listed here, newest first. Versions follow SemVer.
 
+## Unreleased - 8-December-2026
+
+### Mac store screenshots open their window again
+
+Author: Claude Opus 5.5 Medium.
+
+- What: scripts/store-shots-mac.sh sends every launch switch that has no value as "<switch> YES", and MAC_FRAME=none
+  leaves the window's stored frame out.
+- Why: a lone switch made macOS read a later word (the language "(en)", a pause time) as a file to open, so the game
+  opened no window and every Mac capture came back empty. The old stored frame also named a screen layout this Mac no
+  longer has.
+- How: the game only checks that such switches are present, so the added "YES" changes nothing in the game.
+
 ## [0.8.3] - 27-November-2026
 
 ### One design for the whole game

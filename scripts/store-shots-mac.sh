@@ -18,6 +18,9 @@
 # Edited: Claude Opus 5.5 Medium, 26-November-2026 (0.8.1 pictures: the window is 1440 x 900 points. The stored frame
 #          must name the visible frame of a real screen (here the second, Retina one) or the app opens no window at all;
 #          macOS still opens it on the screen in use, keeping only its offset and size. MAC_FRAME overrides it.)
+# Edited: Claude Opus 5.5 Medium, 8-December-2026 (every switch without a value is sent as "<switch> YES": a lone
+#          switch made macOS take the next word as a file to open, and the app then opened no window, so no shot.
+#          MAC_FRAME=none stores no window frame, for a rearranged set of screens.)
 # SRP/DRY check: Pass - the Mac capture only. The scene list and its waits are the same as scripts/store-shots.sh and
 #          the pinned settings the same as scripts/store-shot.sh (both repeated here because those drive a simulator
 #          through simctl, which cannot launch a Mac app); keep the three in step. Framing is compose.swift, uploading
@@ -82,8 +85,19 @@ for lang in "$@"; do
     # Opened through Launch Services (open -n): the binary started straight from a shell runs but never gets a
     # window on this desktop. Its process is then found by its path.
     # The app saves its frame again when it closes, so the size is written before every launch.
-    defaults write "$prefs" "$key" "$frame"
-    open -n "$app" --args -muteSound -AppleLanguages "($lang)" -AppleLocale "$loc" "${pins[@]}" "${extra[@]}" "$@"
+    # MAC_FRAME=none stores no frame: the app opens its own 1440 x 900 window where macOS puts it. Use it when the
+    # screens have been rearranged, since a stored frame naming a screen layout that no longer exists gives no window.
+    if [[ $frame == none ]]; then defaults delete "$prefs" "$key" >/dev/null 2>&1 || true; else defaults write "$prefs" "$key" "$frame"; fi
+    # Every switch that takes no value (-muteSound, -noTitle, -eightRide ...) is given "YES". Without it macOS reads
+    # the switch's neighbour as that switch's value and a later lone word (such as "(en)" or "0.20") as a file to
+    # open, and the app, asked to open a file, opens no game window at all (seen 8-Dec-2026: every capture empty).
+    # The game only checks that such a switch is present, so the "YES" changes nothing else.
+    local raw=(-muteSound -AppleLanguages "($lang)" -AppleLocale "$loc" "${pins[@]}" "${extra[@]}" "$@") args=() i
+    for (( i = 1; i <= ${#raw}; i++ )); do
+      args+=("${raw[i]}")
+      if [[ ${raw[i]} == -[A-Za-z]* ]] && { (( i == ${#raw} )) || [[ ${raw[i+1]} == -[A-Za-z]* ]] }; then args+=(YES); fi
+    done
+    open -n "$app" --args "${args[@]}"
     sleep "$wait"
     local pid=$(pgrep -f "$bin" | head -1)
     local id=$(window_of $pid)
