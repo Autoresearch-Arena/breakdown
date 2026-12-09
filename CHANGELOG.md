@@ -8,6 +8,19 @@ SRP/DRY check: Pass — checked existing README, specification and history; link
 
 All notable changes to this project are listed here, newest first. Versions follow SemVer.
 
+## Unreleased - 9-December-2026
+
+### 0.8.3 store pictures re-taken and the version submitted to App Review
+
+Author: Claude Sonnet 5.5 Medium.
+
+- What: new store screenshots in the 0.8.3 design on every device in twelve languages; a new scripts/store-submit.py;
+  docs/09-Dec-2026-store-submission-handoff.md (state, steps, lessons).
+- Why: every earlier store picture predated the November redesign, and the drafts could not be submitted without a
+  price, App Privacy answers and the two China declarations.
+- How: captured one device at a time, framed with compose.swift, uploaded with store-upload.py, price set by the API,
+  the other answers on the App Store Connect website; both versions were then submitted. No app code changed.
+
 ## Unreleased - 8-December-2026
 
 ### Mac store screenshots open their window again
