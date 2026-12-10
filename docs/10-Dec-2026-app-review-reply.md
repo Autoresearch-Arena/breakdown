@@ -26,7 +26,9 @@ differences, regulated or licensed material, and in-app purchases. The reason ap
   /Volumes/Team 4TB/breakdown-build/review-rec/.
 - The reply is saved on each App Review page as a draft; App Store Connect sends it when the version is resubmitted.
 
-## Left
+## Resubmitted (10-Dec-2026, 12:28 Eastern)
 
-1. When build 53 (1.0.0) finishes processing, attach it to both versions and resubmit
-   (scripts/store-submit.py with the two version ids).
+Both 1.0.0 versions (build 53) are WAITING_FOR_REVIEW. What it took after a 2.1 rejection: attach the new build, send
+the reply (the dialog's Reply button, not Save Draft), then press "Update Review" on each version page (Distribution >
+iOS or macOS > the version). Until that press, the API refuses resubmission with "Version is not ready to be submitted
+yet" and the website's Resubmit button stays greyed out. After it, the API's submitted=true went through.
