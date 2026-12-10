@@ -52,8 +52,9 @@ None. The app works the same in every region. It is translated into twelve langu
 Spanish.
 
 6. Regulated industry or third-party material
-Not applicable. The game is original work: its art, sounds, music and table designs were made for it. It uses no
-licensed brands, characters or players' names.
+Not applicable. The game is original work. Its tables, balls and impact sounds are made in code, and its opening
+music was made by the developer with a music-generation tool. It uses no licensed brands, characters or players'
+names.
 
 7. In-App Purchase
 None. Breakdown is a paid app with the whole game included.
