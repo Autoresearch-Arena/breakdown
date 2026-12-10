@@ -8,6 +8,48 @@ SRP/DRY check: Pass — checked existing README, specification and history; link
 
 All notable changes to this project are listed here, newest first. Versions follow SemVer.
 
+## 1.0.0 - 10-December-2026 (Claude Opus 5.5 Medium)
+- What: Breakdown 1.0.0, the first App Store version. Same game as 0.8.3; only the version number changes.
+- Why: App Review stopped 0.8.3 asking for information (Guideline 2.1), not for a fix, and the Boss named this
+  release version 1.
+- How: MARKETING_VERSION 1.0.0 in the project; the rejected 0.8.3 store versions are renamed 1.0.0 and given the new
+  build; Apple's questions are answered in store/review/app-review-notes.md, which also goes in the App Review
+  notes field. docs/10-Dec-2026-app-review-reply.md has the steps.
+
+## Unreleased - review alerts in the daily sales job (9-Dec-2026, Claude Opus 5.5 Medium)
+- What: the daily sales job now posts to Discord #video-game when App Review approves or rejects Breakdown on either
+  platform, and posts one "where things stand" reminder on 16-Dec-2026.
+- Why: the Boss never opens App Store Connect and asked to hear about the approval and be reminded in a week.
+- How: watch_review() in scripts/sales-dashboard.py, run only by the scheduled job; state in
+  ~/.appstoreconnect/sales/review.json. Docs: docs/09-Dec-2026-sales-dashboard.md.
+
+## Unreleased - 9-December-2026 (sales dashboard)
+
+### Daily sales page and Discord line, no App Store Connect login
+
+Author: Claude Opus 5.5 Medium.
+
+- What: new scripts/sales-dashboard.py and a launchd job (net.markbarney.breakdown-sales, 8:00 and 14:00 Eastern)
+  that pull Apple's daily sales and monthly finance reports with the API key, rewrite a local page at
+  ~/.appstoreconnect/sales/dashboard.html, and post one line to Discord #video-game when there are new sales;
+  docs/09-Dec-2026-sales-dashboard.md.
+- Why: the Boss wants to know if Breakdown makes money without ever logging into App Store Connect.
+- How: the token comes from store-upload.py; reports and the page stay outside the repo; Discord goes through
+  OpenClaw's own sender and never repeats a day; a day holding only free updates or re-downloads is not posted.
+  No app code changed.
+
+## Unreleased - 9-December-2026 (featuring)
+
+### Breakdown nominated for App Store featuring
+
+Author: Claude Opus 5.5 Medium.
+
+- What: a new scripts/store-nominate.py and docs/09-Dec-2026-featuring-nomination.md. An app launch nomination for
+  iPhone, iPad and Mac in all twelve languages, start date 4-January-2027, is submitted to Apple.
+- Why: the Boss asked for featuring and never signs in to App Store Connect, so it goes through the API key.
+- How: the script checks for existing nominations, creates a draft, reads it back, then submits it; on an error it
+  prints Apple's whole answer. No app code changed.
+
 ## Unreleased - 9-December-2026
 
 ### 0.8.3 store pictures re-taken and the version submitted to App Review
