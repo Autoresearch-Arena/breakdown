@@ -18,10 +18,15 @@ differences, regulated or licensed material, and in-app purchases. The reason ap
 - Both rejected store versions renamed 0.8.3 -> 1.0.0 through the API (a rejected version can be renamed).
 - The answers are in store/review/app-review-notes.md and saved as each version's App Review notes.
 
+## Recordings and reply (10-Dec-2026)
+
+- Mac: recorded on the Mac Mini with scripts/record-window.swift (ScreenCaptureKit, the game window only, even when
+  covered). iPhone: the Breakdown iPhone 17 Pro iOS 27.2 simulator (the Boss's call; iPhone Mirroring would not
+  connect). Both are on the public release app-review-1.0.0 and linked in the reply; full-size originals in
+  /Volumes/Team 4TB/breakdown-build/review-rec/.
+- The reply is saved on each App Review page as a draft; App Store Connect sends it when the version is resubmitted.
+
 ## Left
 
-1. Recordings: iPhone from the Boss's own phone; Mac recorded on the Mac Mini while he is away (no screen takeover
-   while he is at it).
-2. Attach the new build to each version (PATCH appStoreVersions/<id>/relationships/build).
-3. Reply on each App Review page (website only) with the answers and the recording, then press Resubmit to App Review,
-   or run scripts/store-submit.py with the two version ids.
+1. When build 53 (1.0.0) finishes processing, attach it to both versions and resubmit
+   (scripts/store-submit.py with the two version ids).
