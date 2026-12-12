@@ -1,15 +1,15 @@
 {
-  "10-jump": "Stuck behind the 8? Jump it.",
-  "12-strike": "Your strike in real units, before you shoot",
   "02-match": "Play the computer. See why it chose that shot.",
+  "12-strike": "Your strike in real units, before you shoot",
   "01-lens": "Watch the physics think",
+  "10-jump": "Stuck behind the 8? Jump it.",
   "03-lesson": "Six short lessons, from stop to jump",
   "08-tables": "Bumper pool, five-pin and bar billiards",
   "13-daily": "One shot a day, the same for everyone",
   "04-real-table": "Then take it to a real table",
   "05-ruling": "Real eight-ball and nine-ball rules",
+  "09-ride": "Ride along with the cue ball",
   "11-lens-bumper": "See why each ball went where it did",
   "06-drill": "Power is how fast you swing",
-  "07-surfaces": "Play on ice, glass, sand, even the Moon",
-  "09-ride": "Ride along with the cue ball"
+  "07-surfaces": "Play on ice, glass, sand, even the Moon"
 }

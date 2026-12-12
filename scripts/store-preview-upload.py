@@ -10,11 +10,15 @@
 #          helpers; videos from /Volumes/Team 4TB/breakdown-build/store-previews/final/<language>/<n>-<shot>.mov, sent in
 #          file-name order.
 #          Usage: ~/.appstoreconnect/venv/bin/python scripts/store-preview-upload.py [language ...]  (default: all twelve)
+# Edited: Claude Opus 5.5 Medium, 12-December-2026 (1.0.1: sends the one cut preview from store-video/final instead of
+#          three Lens clips, and sets its poster frame, which before stayed on Apple's default of five seconds in: an
+#          empty table seen from far off, the first picture on the store page.)
 # SRP/DRY check: Pass - the token, the API call and the language list come from scripts/store-upload.py (loaded by path,
 #          since its name has a dash); only the preview-set and preview calls are new here.
 import hashlib
 import importlib.util
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
@@ -23,7 +27,13 @@ spec = importlib.util.spec_from_file_location("store_upload", ROOT / "store-uplo
 su = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(su)
 
-VIDEOS = Path("/Volumes/Team 4TB/breakdown-build/store-previews/final")
+VIDEOS = Path("/Volumes/Team 4TB/breakdown-build/store-video/final")
+# One preview per language: the cut store-video-cut.sh makes. Only the first preview autoplays and every preview takes
+# a slot ahead of the screenshots, so a second or third one only pushes the pictures off the first screen.
+VIDEO_NAME = "app-preview-iphone-6.9.mov"
+# The poster frame (hours:minutes:seconds:frames at 30 fps): the cue ball in the air over the 8, in the slowed jump.
+# It is the still a visitor sees before the preview plays, so it must be a moment, never a menu or a dark frame.
+POSTER = "00:00:01:03"
 # The 6.9-inch iPhone previews go in the 6.7-inch preview type, as the screenshots do (store-upload.py).
 PREVIEW_TYPE = "IPHONE_67"
 
@@ -41,6 +51,14 @@ def upload(set_id, path):
         urllib.request.urlopen(part, timeout=300).read()
     su.call("PATCH", f"/v1/appPreviews/{reserved['id']}", {"data": {"type": "appPreviews", "id": reserved["id"],
         "attributes": {"uploaded": True, "sourceFileChecksum": hashlib.md5(data).hexdigest()}}})
+    # Apple ignores the poster frame until the video is processed, so it is set once processing is done.
+    for _ in range(60):
+        state = su.call("GET", f"/v1/appPreviews/{reserved['id']}")["data"]["attributes"]["assetDeliveryState"]["state"]
+        if state in ("COMPLETE", "FAILED"):
+            break
+        time.sleep(10)
+    su.call("PATCH", f"/v1/appPreviews/{reserved['id']}", {"data": {"type": "appPreviews", "id": reserved["id"],
+        "attributes": {"previewFrameTimeCode": POSTER}}})
     return reserved["id"]
 
 
@@ -56,7 +74,7 @@ def main():
                 su.call("GET", f"/v1/appStoreVersions/{version}/appStoreVersionLocalizations?limit=50")["data"]}
     for lang in languages:
         locale = su.LOCALES[lang]
-        videos = sorted((VIDEOS / lang).glob("*.mov"))[:3]
+        videos = [p for p in [VIDEOS / lang / VIDEO_NAME] if p.exists()]
         if not videos:
             print(f"{lang}: no videos; left as it was", flush=True)
             continue

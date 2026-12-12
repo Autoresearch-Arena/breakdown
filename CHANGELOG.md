@@ -9,12 +9,20 @@ SRP/DRY check: Pass — checked existing README, specification and history; link
 All notable changes to this project are listed here, newest first. Versions follow SemVer.
 
 ## 1.0.1 - 12-December-2026 (Claude Opus 5.5 Medium)
-- What: Breakdown 1.0.1. New App Store picture order; the game is the same as 1.0.0.
-- Why: the Boss did not like the store page's leading picture (the bumper-pool Physics Lens blueprint, which does not
-  read as pool at a glance). A live version's pictures are locked, so a new version carries the change.
-- How: the caption files' key order (store/screenshots/captions/*.json), which scripts/store-upload.py follows, now
-  leads with the jump shot, then the strike numbers on the real table and the match; the same ten pictures go up.
-  MARKETING_VERSION 1.0.1.
+- What: Breakdown 1.0.1. A new App Store preview video and picture order; the game is the same as 1.0.0.
+- Why: the Boss did not like how the store page opened. Looked at as a visitor sees it, the page led with three
+  preview videos whose poster frames were all the same empty table seen from far off (Apple's default poster, five
+  seconds in), each then holding still on small Lens text that cannot be read with the sound off, and ending on a black
+  title card. A live version's media is locked, so a new version carries the change.
+- How: one preview instead of three, so the pictures follow straight after it. It is cut fresh from the current game
+  (scripts/store-video.sh records, scripts/store-video-cut.sh cuts): the cue ball jumping the 8 from the ride camera,
+  slowed through the jump, then the massé ride, the break melting into the Physics Lens, bumper pool and the massé on
+  the Moon, about 18 seconds with a cut every three to four seconds. Each beat carries a large caption taken from the
+  screenshots' translated captions (store/screenshots/video-captions.swift draws them), since the preview autoplays
+  muted. Beat times count from the end of each recording's launch black, so one set of times fits all twelve
+  languages. The poster frame is set to the cue ball in the air over the 8 (scripts/store-preview-upload.py). The
+  pictures now open with the match against the computer and the strike numbers, since the video already shows the
+  jump (store/screenshots/captions/*.json key order). MARKETING_VERSION 1.0.1.
 
 ## 1.0.0 - 10-December-2026 (Claude Opus 5.5 Medium)
 - What: Breakdown 1.0.0, the first App Store version. Same game as 0.8.3; only the version number changes.

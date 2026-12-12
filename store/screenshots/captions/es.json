@@ -1,15 +1,15 @@
 {
-  "10-jump": "¿Tapado tras la 8? Sáltala.",
-  "12-strike": "Tu golpe en unidades reales, antes de tirar",
   "02-match": "Juega contra el ordenador y mira por qué tira así",
+  "12-strike": "Tu golpe en unidades reales, antes de tirar",
   "01-lens": "Mira cómo piensa la física",
+  "10-jump": "¿Tapado tras la 8? Sáltala.",
   "03-lesson": "Seis lecciones cortas, de parar a saltar",
   "08-tables": "Bumper pool, cinco bolos y bar billiards",
   "13-daily": "Un tiro al día, el mismo para todos",
   "04-real-table": "Y luego, a una mesa de verdad",
   "05-ruling": "Reglas de verdad de bola 8 y bola 9",
+  "09-ride": "Viaja con la bola blanca",
   "11-lens-bumper": "Mira por qué cada bola fue adonde fue",
   "06-drill": "La potencia es la velocidad de tu golpe",
-  "07-surfaces": "Juega en hielo, cristal, arena e incluso en la Luna",
-  "09-ride": "Viaja con la bola blanca"
+  "07-surfaces": "Juega en hielo, cristal, arena e incluso en la Luna"
 }
