@@ -8,6 +8,14 @@ SRP/DRY check: Pass — checked existing README, specification and history; link
 
 All notable changes to this project are listed here, newest first. Versions follow SemVer.
 
+## 1.0.1 - 12-December-2026 (Claude Opus 5.5 Medium)
+- What: Breakdown 1.0.1. New App Store picture order; the game is the same as 1.0.0.
+- Why: the Boss did not like the store page's leading picture (the bumper-pool Physics Lens blueprint, which does not
+  read as pool at a glance). A live version's pictures are locked, so a new version carries the change.
+- How: the caption files' key order (store/screenshots/captions/*.json), which scripts/store-upload.py follows, now
+  leads with the jump shot, then the strike numbers on the real table and the match; the same ten pictures go up.
+  MARKETING_VERSION 1.0.1.
+
 ## 1.0.0 - 10-December-2026 (Claude Opus 5.5 Medium)
 - What: Breakdown 1.0.0, the first App Store version. Same game as 0.8.3; only the version number changes.
 - Why: App Review stopped 0.8.3 asking for information (Guideline 2.1), not for a fix, and the Boss named this
