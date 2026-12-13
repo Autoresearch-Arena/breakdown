@@ -25,7 +25,7 @@ xcrun simctl status_bar "$device" override --time 9:41 --dataNetwork wifi --wifi
 clip() {
   local secs=$1 out=$2; shift 2
   local name=${out:t}
-  if [[ -n $CLIPS ]] && [[ " $CLIPS " != *" ${name%%-*} "* ]]; then return; fi
+  if [[ -n $CLIPS ]] && [[ " $CLIPS " != *" ${name%%-*} "* ]]; then return 0; fi
   mkdir -p "${out:h}"
   xcrun simctl terminate "$device" com.voynichlabs.breakdown >/dev/null 2>&1 || true
   sleep 0.5

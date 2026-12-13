@@ -23,6 +23,9 @@ All notable changes to this project are listed here, newest first. Versions foll
   languages. The poster frame is set to the cue ball in the air over the 8 (scripts/store-preview-upload.py). The
   pictures now open with the match against the computer and the strike numbers, since the video already shows the
   jump (store/screenshots/captions/*.json key order). MARKETING_VERSION 1.0.1.
+- Release fix: scripts/testflight.py no longer retires a build that an App Store version uses. The first 1.0.1 push
+  retired build 53 while the Mac's 1.0.0 was in App Review on it; the Mac version was moved to 1.0.1 (build 55) and
+  resubmitted.
 
 ## 1.0.0 - 10-December-2026 (Claude Opus 5.5 Medium)
 - What: Breakdown 1.0.0, the first App Store version. Same game as 0.8.3; only the version number changes.

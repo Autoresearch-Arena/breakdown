@@ -37,6 +37,8 @@
 #          string catalog (first, because it takes a second), and the app's own tests (the shared scheme's Test
 #          action, the BreakdownTests target) on one iPhone simulator, last. Either failing stops the release with
 #          the failing names, and nothing is uploaded.)
+# Edited: Claude Opus 5.5 Medium, 12-December-2026 (a build an App Store version uses is never retired: the 1.0.1
+#          store-page push retired build 53 while the Mac's 1.0.0 was in App Review on it.)
 # SRP/DRY check: Pass - the only release script in this repo. It talks to App Store Connect on its own (a few calls)
 #          instead of importing the dog game's helper, so this repo does not depend on another checkout.
 import json
@@ -335,13 +337,26 @@ def wait_for_processing(build, platforms):
     return done
 
 
+def store_build_ids():
+    """The builds the app's App Store versions use, every platform and state (the record keeps only a few versions)."""
+    ids = set()
+    for v in call("GET", f"/v1/apps/{APP_ID}/appStoreVersions?limit=50&include=build").get("data", []):
+        linked = v.get("relationships", {}).get("build", {}).get("data")
+        if linked:
+            ids.add(linked["id"])
+    return ids
+
+
 def publish(platform, new, keep_ids, version, soft):
     """Give testers this platform's new build: retire its older builds, add it to the public group, set the note and
     ask for beta review. `keep_ids` are every build this run uploaded, never retired whatever the platform filter
     returns. `soft` makes the group step optional (the Mac's), so a refusal there cannot stop the run."""
-    # Testers see only the newest build; older ones of this platform leave TestFlight and the review queue.
+    # Testers see only the newest build; older ones of this platform leave TestFlight and the review queue. A build an
+    # App Store version uses (on sale, in review or being prepared) is never retired: an expired build cannot go
+    # through App Review, and on 12-December-2026 a store-page push expired the build the Mac version was in review on.
+    in_store = store_build_ids()
     for old in builds(platform["api"]):
-        if old["id"] not in keep_ids and not old["attributes"]["expired"]:
+        if old["id"] not in keep_ids and old["id"] not in in_store and not old["attributes"]["expired"]:
             call("PATCH", f"/v1/builds/{old['id']}",
                  {"data": {"type": "builds", "id": old["id"], "attributes": {"expired": True}}}, soft=True)
             say(f"Retired {platform['name']} build {old['attributes']['version']}")
